@@ -8,8 +8,10 @@
 
 # Everything else: security hardening. frame-ancestors is the directive that
 # matters for a Safe App — the app must be embeddable inside the Safe{Wallet}
-# iframe (*.safe.global) and refused everywhere else.
+# iframe and refused everywhere else. Allow both the production Wallet
+# (*.safe.global) and the staging Wallet (*.5afe.dev, e.g.
+# safe-wallet-web.dev.5afe.dev) so the app can be added as a custom app there.
 /*
-  Content-Security-Policy: frame-ancestors 'self' https://*.safe.global
+  Content-Security-Policy: frame-ancestors 'self' https://*.safe.global https://*.5afe.dev
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

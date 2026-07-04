@@ -184,7 +184,7 @@ Deploy-time security headers ship in [`public/_headers`](public/_headers) (see [
 
 Deploy config is version-controlled in [`wrangler.jsonc`](wrangler.jsonc): name, compatibility date, and `assets` (directory `./dist`, SPA `not_found_handling`). Deliberately **no** `@cloudflare/vite-plugin` or `wrangler` dependency — this is a plain static SPA with no Worker code, and CF's build environment supplies `wrangler`.
 
-[`public/_headers`](public/_headers) supplies `Access-Control-Allow-Origin: *` on the manifest (the Wallet fetches it cross-origin) plus hardening headers — `X-Content-Type-Options`, `Referrer-Policy`, and a CSP `frame-ancestors` allowing `https://*.safe.global` so only the Safe{Wallet} can embed the app.
+[`public/_headers`](public/_headers) supplies `Access-Control-Allow-Origin: *` on the manifest (the Wallet fetches it cross-origin) plus hardening headers — `X-Content-Type-Options`, `Referrer-Policy`, and a CSP `frame-ancestors` allowing `https://*.safe.global` (production Safe{Wallet}) and `https://*.5afe.dev` (staging, e.g. `safe-wallet-web.dev.5afe.dev`) so only the Safe{Wallet} can embed the app.
 
 Build settings (CF dashboard): build command `yarn build`, deploy command `wrangler deploy`, env `NODE_VERSION=20`. Vite ≥6 is required for CF's wrangler autoconfig; Yarn 4 is picked up from the `packageManager` field via Corepack.
 
