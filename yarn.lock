@@ -929,12 +929,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@safe-global/safe-deployments@npm:^1.37.56":
-  version: 1.37.56
-  resolution: "@safe-global/safe-deployments@npm:1.37.56"
+"@safe-global/safe-deployments@npm:^1.37.58":
+  version: 1.37.58
+  resolution: "@safe-global/safe-deployments@npm:1.37.58"
   dependencies:
     semver: "npm:^7.6.2"
-  checksum: 10c0/f4cc628816a858416f91c2b47d6a13c3f8a833f4c377feb5d26e0884600fb72377983bae0321df2dc82fa318c0bd70a166d31f85f53b66c3f92f8477d5073a9d
+  checksum: 10c0/3d3ae0c4a2c8a40c037bfe8422cd56f9024e979a32f25f686fd9e3cea54e48ec158e5aae92846b7f8663dc1f6d4505b78ac402f4fe402331cc73b7c06481df82
   languageName: node
   linkType: hard
 
@@ -2008,7 +2008,7 @@ __metadata:
   dependencies:
     "@biomejs/biome": "npm:^2.4.15"
     "@safe-global/safe-apps-sdk": "npm:^9.1.0"
-    "@safe-global/safe-deployments": "npm:^1.37.56"
+    "@safe-global/safe-deployments": "npm:^1.37.58"
     "@types/react": "npm:^18.3.3"
     "@types/react-dom": "npm:^18.3.0"
     "@vitejs/plugin-react": "npm:^4.3.4"
