@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "@safe-global/safe-apps-sdk": "^9.1.0",
-    "@safe-global/safe-deployments": "^1.37.56",
+    "@safe-global/safe-deployments": "^1.37.62",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "viem": "^2.21.0"
